@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block newcss %}
+<link rel="stylesheet" href="{% static 'css/home1.css' %}">
+{% endblock %}
+
+{% block main %}
+
+<div class="product-container">
+    {% for i in prd %}
+        <div class="info">
+            <a href="{% url 'detailurl' i.product_id %}">
+                <img src="{{ i.image.url }}" alt="{{ i.product_name }}">
+            </a>
+
+            <p><strong>{{ i.product_name }}</strong></p>
+            <p>₹{{ i.price }}</p>
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

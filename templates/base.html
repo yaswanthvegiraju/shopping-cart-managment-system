@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+{% load static %}
+
+<html>
+<head>
+    <title>ONLINE SHOPPING APP</title>
+
+    <link rel="stylesheet" href="{% static 'css/base1.css' %}">
+
+    {% block newcss %}
+    {% endblock %}
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h1 class="logo">ONLINE SHOPPING</h1>
+
+        <nav class="nav-links">
+
+            {% if request.user.is_authenticated %}
+
+                <span class="welcome">
+                    Hi, {{ request.user.username }}
+                </span>
+
+                <a href="{% url 'viewcarturl' %}" class="cart-btn">
+                    🛒 My Cart
+                </a>
+
+                <a href="{% url 'logouturl' %}" class="logout-btn">
+                    Logout
+                </a>
+
+            {% else %}
+
+                <a href="{% url 'loginurl' %}" class="login-btn">
+                    Login
+                </a>
+
+                <a href="{% url 'registerurl' %}" class="register-btn">
+                    Register
+                </a>
+
+            {% endif %}
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        {% block main %}
+        {% endblock %}
+
+    </main>
+
+    {% block script %}
+    {% endblock %}
+
+</body>
+</html>

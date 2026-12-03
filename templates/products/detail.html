@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block newcss %}
+<link rel="stylesheet" href="{% static 'css/detail1.css' %}">
+{% endblock %}
+
+{% block main %}
+<div class="display">
+
+    <div class="img">
+        <img src="{{ prd.image.url }}" alt="{{ prd.product_name }}">
+    </div>
+
+    <div class="des">
+        <h1>{{ prd.product_name }}</h1>
+        <p class="price">₹{{ prd.price }}</p>
+
+        <form action="{% url 'addcarturl' prd.product_id %}" method="POST">
+            {% csrf_token %}
+
+            <div class="quantity">
+                <button id="dec">-</button>
+                <input type="text" id="qty" name="qty" value="1" >
+                <button id="inc">+</button>
+                
+            </div>
+
+            <input type="submit" value="Add to Cart">
+        </form>
+    </div>
+
+</div>
+{% endblock %}
+
+{% block script %}
+<script src="{% static 'js/detail.js' %}"></script>
+{% endblock %}
+

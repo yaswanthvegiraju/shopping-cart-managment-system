@@ -1,0 +1,193 @@
+```css
+/* Universal Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    max-width: 100%;
+    min-height: 75px;
+    background: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 25px;
+    gap: 10px;
+
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* Website Logo */
+.logo {
+    color: #172554;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* Navigation Container */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Username */
+.welcome {
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 5px;
+    white-space: nowrap;
+}
+
+/* Common Button Styling */
+.nav-links a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 85px;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+/* Cart Button */
+.cart-btn {
+    background: #fff7d6;
+    color: #a16207;
+    border: 1px solid #facc15;
+}
+
+.cart-btn:hover {
+    background: #facc15;
+    color: #172554;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(250,204,21,0.25);
+}
+
+/* Logout Button */
+.logout-btn {
+    background: #fff0f0;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Login Button */
+.login-btn {
+    background: #ffffff;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.login-btn:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* Register Button */
+.register-btn {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+}
+
+.register-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(37,99,235,0.2);
+}
+
+/* Main Content */
+main {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 25px;
+    margin: 0 auto;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        gap: 7px;
+    }
+
+    .nav-links a {
+        padding: 9px 12px;
+        min-width: 75px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .welcome {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        min-width: auto;
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    main {
+        padding: 15px 10px;
+    }
+}

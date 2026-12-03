@@ -1,0 +1,58 @@
+.account-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.account-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    box-sizing: border-box;
+}
+
+.account-card h2 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.account-card form p {
+    margin-bottom: 18px;
+}
+
+.account-card label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.account-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.account-card button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: blue;
+    color: white;
+}
